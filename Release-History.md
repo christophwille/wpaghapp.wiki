@@ -1,5 +1,13 @@
 Dates shown are the dates when the app was available in the store to the general public.
 
+# 2.0 - October 27th, 2014
+
+* Support for organizations (repositories, members)
+
+# 1.6 - October 22th, 2014
+
+* Bugfix release (crash when authenticating against GitHub)
+
 # 1.5 - October 12th, 2014
 
 * Drill-down into followers and following
