@@ -1,5 +1,9 @@
 Dates shown are the dates when the app was available in the store to the general public.
 
+# 2.1 - January 7th, 2015
+
+* Support browsing the repository (new code tab in repository view)
+
 # 2.0 - October 27th, 2014
 
 * Support for organizations (repositories, members)
